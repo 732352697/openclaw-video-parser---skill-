@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(ffmpeg:*)",
+      "Bash(where:*)",
+      "Bash(pip install:*)",
+      "Bash(winget install:*)",
+      "Bash(export PATH=\"$PATH:/c/Users/Chen/AppData/Local/Microsoft/WinGet/Links\")",
+      "Bash(awk:*)",
+      "Read(//c/Users/Chen/AppData/Local/**)",
+      "Bash(tree:*)",
+      "Bash(taskkill:*)",
+      "Bash(dir \"C:\\Users\\Chen\\Desktop\\剪辑skill\\output\" /b)",
+      "Bash(set OPENAI_API_KEY=sk-LMHh3saCCV0JtQffqorDa9RmMCE87HxDXpFBlGBC3yRBRDVX)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(findstr \"1080\")",
+      "Bash(curl:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

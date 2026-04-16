@@ -1,0 +1,25 @@
+# OpenClaw - 多平台内容解析与视频抽帧模块
+# pip install -r requirements.txt
+
+# 数据验证
+pydantic>=2.0
+
+# HTTP 客户端（异步 + 流式下载）
+httpx[http2]>=0.27
+
+# 视频信息提取（YouTube / B站 / 通用）
+yt-dlp>=2024.5.1
+
+# FFmpeg Python 绑定（音频提取 + 关键帧抽取）
+# 前置条件：系统中必须安装 FFmpeg 并加入 PATH
+# Windows: winget install ffmpeg  /  scoop install ffmpeg
+# macOS:   brew install ffmpeg
+# Linux:   sudo apt install ffmpeg
+ffmpeg-python>=0.2.0
+
+# OpenAI API（Whisper ASR + GPT-4o Vision）
+openai>=1.0.0
+
+# 图像处理（压缩 + Base64 编码）
+Pillow>=10.0.0
+
